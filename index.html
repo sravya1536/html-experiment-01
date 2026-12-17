@@ -1,0 +1,172 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lendi Institute – Department of CSE</title>
+</head>
+<body>
+
+    <header>
+        <h1>Lendi Institute of Engineering and Technology</h1>
+        <h2>Department of CSE</h2>
+        <p>Welcome to the Computer Science and Engineering Department</p>
+
+        <nav>
+            <a href="#about">About</a> |
+            <a href="#courses">Courses</a> |
+            <a href="#timetable">Timetable</a> |
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <hr>
+
+    <main>
+        <section id="about">
+            <h2>About Our Department</h2>
+
+            <p>
+                The <b>Computer Science and Engineering</b> department
+                provides quality education.
+                Students learn <i>programming and technology</i>.
+                We focus on <u>practical knowledge</u> and
+                <mark>skill development</mark>.
+            </p>
+                
+
+            <img src="college.jpg" alt="College campus" width="400">
+
+            <p>
+                Visit the
+                <a href="https://lendi.edu.in/" target="_blank">Lendi Institute Website</a>
+            </p>
+        </section>
+
+        <hr>
+
+        <section id="courses">
+            <h2>Courses Offered</h2>
+
+            <h3>Steps to Join</h3>
+            <ol>
+                <li>Apply for admission</li>
+                <li>Attend counselling</li>
+                <li>Complete admission process</li>
+                <li>Join the department</li>
+            </ol>
+
+            <h3>Laboratories</h3>
+            <ul>
+                <li>Programming Lab</li>
+                <li>Database Lab
+                    <ul>
+                        <li>MySQL</li>
+                        <li>MongoDB</li>
+                    </ul>
+                </li>
+                <li>Networking Lab</li>
+            </ul>
+
+            <h3>Departments</h3>
+            <dl>
+                <dt>CSE</dt>
+                <dd>Computer Science and Engineering</dd>
+
+                <dt>ECE</dt>
+                <dd>Electronics and Communication Engineering</dd>
+
+                <dt>EEE</dt>
+                <dd>Electrical and Electronics Engineering</dd>
+            </dl>
+        </section>
+
+        <hr>
+
+        <section id="timetable">
+            <h2>Department Timetable</h2>
+
+            <table border="1" cellpadding="10">
+                <caption>Weekly Class Timetable</caption>
+
+                <tr>
+                    <th>Day</th>
+                    <th>9:00 - 10:00</th>
+                    <th>10:00 - 11:00</th>
+                    <th>11:00 - 12:00</th>
+                </tr>
+
+                <tr>
+                    <td>Monday</td>
+                    <td>HTML</td>
+                    <td rowspan="2">Project work</td>
+                    <td>CN</td>
+                </tr>
+
+                <tr>
+                    <td>Tuesday</td>
+                    <td>Java</td>
+                    <td>DBMS</td>
+                </tr>
+
+                <tr>
+                    <td>Wednesday</td>
+                    <td colspan="2">Seminar and Library</td>
+                    <td>DAA</td>
+                </tr>
+            </table>
+        </section>
+
+        <hr>
+
+        <section id="contact">
+            <h2>Contact Us</h2>
+
+            <form action="#" method="post">
+
+                <label for="name">Name:</label>
+                <input type="text" id="name" name="name" required>
+                <br><br>
+
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required>
+                <br><br>
+
+                <label>Gender:</label>
+                <input type="radio" name="gender" value="Male"> Male
+                <input type="radio" name="gender" value="Female"> Female
+                <br><br>
+
+
+                <label for="course">Select Course:</label>
+                <select id="course" name="course" required>
+                    <option value="">Choose Course</option>
+                    <option value="CSE">CSE</option>
+                    <option value="ECE">ECE</option>
+                    <option value="EEE">EEE</option>
+                </select>
+                <br><br>
+
+                <label for="message">Message:</label>
+                <br>
+                <textarea id="message" name="message" rows="4" cols="30"></textarea>
+                <br><br>
+
+                <button type="submit">Send</button>
+                <button type="reset">Clear</button>
+
+            </form>
+        </section>
+    </main>
+
+    <hr>
+
+    <footer>
+        <p>&copy; 2026 Lendi Institute of Engineering and Technology</p>
+        <p>Department of Computer Science and Engineering</p>
+        <a href="https://lendi.edu.in/" target="_blank">Lendi Institute Website</a>
+    </footer>
+
+</body>
+</html>
